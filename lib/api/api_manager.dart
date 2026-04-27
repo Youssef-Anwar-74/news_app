@@ -25,7 +25,7 @@ class ApiManager {
       var json = jsonDecode(responseBody);
 
       /// json
-      /// json => obje
+      /// json =>
       //return SourceResponse.fromJson(jsonDecode(response.body));
       return SourceResponse.fromJson(json);
     }catch(e){
